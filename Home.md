@@ -9,7 +9,6 @@ Bienvenue dans la documentation du site [evo360.ch](https://evo360.ch).
 | Tous les liens utiles (Google, Cloudflare…) | [Liens utiles](./Liens-utiles) |
 | Architecture, DNS, déploiement, reprise technique | [Documentation technique](./Technique) |
 | Problèmes fréquents et solutions | [FAQ](./FAQ) |
-| Credentials (accès restreint) | [lien à venir] |
 
 ---
 
