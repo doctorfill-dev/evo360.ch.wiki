@@ -1,5 +1,3 @@
----
-
 <div align="center">
   <a href="https://evo360.ch">
     <img src="https://raw.githubusercontent.com/doctorfill-dev/.github/main/assets/DF_1024x1024.png" width="36" alt="DoctorFill" />
