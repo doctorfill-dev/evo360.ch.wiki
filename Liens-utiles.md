@@ -5,9 +5,14 @@
 | Description | Lien |
 |---|---|
 | Site de production | https://evo360.ch |
+| Site de production | https://sportmed360.ch |
 | Site de test (staging) | https://dev-evo360.jonathan-9fc.workers.dev/ |
+| Site de test (staging) | https://dev-sportmed360.jonathan-9fc.workers.dev/ |
 | CMS (administration contenu) | https://evo360.ch/keystatic/ |
+| CMS (administration contenu) | https://sportmed360.ch/keystatic/ |
 | Code source (GitHub) | https://github.com/doctorfill-dev/evo360.ch |
+| Code source (GitHub) | https://github.com/doctorfill-dev/sportmed360.ch |
+| Liste des tâches à faire |https://github.com/orgs/doctorfill-dev/projects/4/views/6
 
 ---
 
