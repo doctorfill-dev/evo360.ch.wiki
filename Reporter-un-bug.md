@@ -32,7 +32,11 @@ Rendez-vous sur :
 
 Cliquer sur le bouton vert **New issue** en haut à droite.
 
-![Bouton New issue](https://github.com/user-attachments/assets/new-issue-button)
+<div align="center">
+ <img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/74b82ce6-0bda-4935-9d9c-838f16837005" />
+</div>
+
+> src : https://github.com/doctorfill-dev/evo360.ch/issues
 
 ---
 
