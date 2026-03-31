@@ -73,6 +73,6 @@ Métriques réseau : bande passante, requêtes bloquées, temps de réponse.
 | Description | Lien |
 |---|---|
 | Dépôt principal | https://github.com/doctorfill-dev/evo360.ch |
-| Actions (CI/CD — historique des déploiements) | https://github.com/doctorfill-dev/evo360.ch/actions |
+| Actions (CI/CD : historique des déploiements) | https://github.com/doctorfill-dev/evo360.ch/actions |
 | Issues (bugs, tâches) | https://github.com/doctorfill-dev/evo360.ch/issues |
 | Pull requests | https://github.com/doctorfill-dev/evo360.ch/pulls |

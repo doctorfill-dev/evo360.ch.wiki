@@ -47,7 +47,7 @@ Le CMS est simple d'utilisation : changer le texte dans les champs, puis cliquer
 2. Uploader la nouvelle image
 3. Cliquer **Save**
 
-Après un upload, **contacter le développeur** pour qu'il lance `npm run resize`. Cette étape génère les versions optimisées pour mobile — sans elle, les images peuvent s'afficher floues ou ne pas apparaître du tout.
+Après un upload, **contacter le développeur** pour qu'il lance `npm run resize`. Cette étape génère les versions optimisées pour mobile // sans elle, les images peuvent s'afficher floues ou ne pas apparaître du tout.
 
 ### Tailles recommandées
 
@@ -57,19 +57,19 @@ Après un upload, **contacter le développeur** pour qu'il lance `npm run resize
 | Header page service | 1200 × 800 px | WebP / JPG |
 | Photo équipe | 600 × 600 px (carré) | WebP / JPG |
 | Post Instagram | 600 × 600 px (carré) | WebP / JPG |
-| Logo partenaire | — | SVG |
+| Logo partenaire | // | SVG |
 
 ---
 
 ## ⚠️ Attention : les images peuvent disparaître après une sauvegarde
 
-Keystatic **renomme tous les fichiers images** à chaque sauvegarde du formulaire — même si vous n'avez modifié que du texte. Les anciens fichiers sont vidés et les variantes responsives ne sont pas régénérées.
+Keystatic **renomme tous les fichiers images** à chaque sauvegarde du formulaire // même si vous n'avez modifié que du texte. Les anciens fichiers sont vidés et les variantes responsives ne sont pas régénérées.
 
 **Si des images disparaissent après une sauvegarde :**
 1. Ne pas refaire de sauvegarde CMS (cela aggraverait le problème)
 2. Contacter `dev@doctorfill.ch` immédiatement
 
-→ Voir [FAQ — Les images ont disparu](./FAQ) pour la procédure complète.
+→ Voir [FAQ // Les images ont disparu](./FAQ) pour la procédure complète.
 
 ---
 

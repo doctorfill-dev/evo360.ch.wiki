@@ -1,10 +1,10 @@
-# FAQ — Problèmes fréquents
+# FAQ : Problèmes fréquents
 
 ---
 
 ## Le site ne se met pas à jour après une modification dans le CMS
 
-1. Attendre **1–2 minutes** — le build et le déploiement prennent du temps.
+1. Attendre **1–2 minutes** : le build et le déploiement prennent du temps.
 2. Vider le cache du navigateur (`Cmd+Shift+R` sur Mac, `Ctrl+Shift+R` sur Windows).
 3. Vérifier que la modification a bien été sauvegardée (bouton **Save** dans le CMS).
 4. Si le problème persiste : vérifier le statut du déploiement sur [GitHub Actions](https://github.com/doctorfill-dev/evo360.ch/actions).
@@ -23,7 +23,7 @@ C'est le problème le plus courant et le plus critique.
 - Erreurs 404 dans la console sur des chemins `image@400w.webp`
 
 **Que faire immédiatement :**
-1. **Ne pas refaire de sauvegarde CMS** — cela aggraverait le problème.
+1. **Ne pas refaire de sauvegarde CMS** : cela aggraverait le problème.
 2. Contacter `dev@doctorfill.ch` ou Jonathan.
 3. Le développeur restaure les images via git et relance `npm run resize`.
 
@@ -38,7 +38,7 @@ C'est le problème le plus courant et le plus critique.
 
 - Vérifier l'URL : elle doit correspondre exactement au slug défini dans le CMS.
 - Si la page vient d'être créée, attendre le déploiement (~2 min).
-- Si une ancienne URL renvoie une 404 après un renommage, c'est normal — Google désindexera progressivement l'ancienne URL.
+- Si une ancienne URL renvoie une 404 après un renommage, c'est normal : Google désindexera progressivement l'ancienne URL.
 
 ---
 
@@ -72,7 +72,7 @@ C'est le problème le plus courant et le plus critique.
 
 - Vérifier que le champ image est bien sauvegardé dans le CMS.
 - Vérifier que le nom du fichier ne contient pas d'accents, espaces ou caractères spéciaux.
-- Contacter `dev@doctorfill.ch` pour que `npm run resize` soit lancé — cette étape est indispensable après tout upload.
+- Contacter `dev@doctorfill.ch` pour que `npm run resize` soit lancé : cette étape est indispensable après tout upload.
 
 ---
 

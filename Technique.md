@@ -28,7 +28,7 @@ GitHub (code source)
 |---|---|---|---|
 | `main` | Production | https://evo360.ch | Automatique (push) |
 | `dev` | Staging | https://dev-evo360.jonathan-9fc.workers.dev/ | Automatique (push) |
-| `design/*` | Expérimental | — | Manuel uniquement |
+| `design/*` | Expérimental | // | Manuel uniquement |
 
 ---
 
@@ -37,10 +37,10 @@ GitHub (code source)
 | Outil | Rôle | Version |
 |---|---|---|
 | [Eleventy (11ty)](https://www.11ty.dev/) | Générateur de site statique | 3.x |
-| [Nunjucks](https://mozilla.github.io/nunjucks/) | Langage de templates HTML | — |
+| [Nunjucks](https://mozilla.github.io/nunjucks/) | Langage de templates HTML | // |
 | [Keystatic](https://keystatic.com/) | CMS Git-based | 0.5.x |
 | [Vite](https://vitejs.dev/) | Bundler pour l'interface admin Keystatic | 6.x |
-| [Cloudflare Workers](https://workers.cloudflare.com/) | Hébergement + logique serveur | — |
+| [Cloudflare Workers](https://workers.cloudflare.com/) | Hébergement + logique serveur | // |
 | [Wrangler](https://developers.cloudflare.com/workers/wrangler/) | CLI de déploiement Cloudflare | 3.x |
 
 ---
@@ -79,7 +79,7 @@ Les DNS du domaine `evo360.ch` sont gérés directement par Cloudflare (nameserv
 Accès : [dash.cloudflare.com](https://dash.cloudflare.com) > evo360.ch > **DNS**
 
 > ⚠️ Ne pas supprimer d'enregistrements sans savoir ce qu'ils font. En particulier :
-> - Les enregistrements **MX** (messagerie — suppression = perte des emails)
+> - Les enregistrements **MX** (messagerie // suppression = perte des emails)
 > - Les enregistrements **TXT** de type SPF/DKIM (authentification email)
 > - Les enregistrements **TXT** de vérification Google Search Console
 

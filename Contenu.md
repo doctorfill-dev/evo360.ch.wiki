@@ -76,6 +76,6 @@ Cette page explique comment modifier les différentes sections du site via le CM
 | Photo équipe | 600 × 600 px (carré) | WebP / JPG |
 | Post Instagram | 600 × 600 px (carré) | WebP / JPG |
 | Hero (images empilées) | 1200 × 900 px | WebP / JPG |
-| Logo partenaire | — | SVG |
+| Logo partenaire | // | SVG |
 
 **Après tout upload d'image**, le développeur doit lancer `npm run resize` pour générer les versions responsives. Sans cette étape, les images peuvent ne pas s'afficher correctement sur mobile.
